@@ -26,9 +26,7 @@ Untuk Blox Studio, folder `kit/` adalah pipeline Blender-nya — baca `skills/be
 
 ## Catatan
 
-- Setiap skill tetap milik pembuat aslinya; lisensi masing-masing ada di foldernya (MIT untuk Blox Studio, What If Animation, dan Stickman Video Director).
-- Suara ElevenLabs paket gratis tidak boleh dipakai untuk monetisasi — cek syaratnya sebelum upload untuk cari uang.
-- Repo asal:
+- repo asal
   - https://github.com/BetaVersionHQ/beta-version-blox-studio
   - https://github.com/kelano86/what-if-animation
   - https://github.com/deenukhan/stick-figure-shorts
